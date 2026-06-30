@@ -21,7 +21,7 @@
     <section class="hero" style="border-top: none">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">SOFTWARE CONSULTANCY — EST. 2016</div>
+          <div class="eyebrow">SOFTWARE CONSULTANCY - EST. 2025</div>
           <h1 class="headline">
             We build the software your business <em>stands on.</em>
           </h1>
@@ -181,7 +181,7 @@
           "A plumb line doesn't care what's fashionable. It just tells you
           what's true."
         </blockquote>
-        <div class="quote-attr">— Syndee Consult founding principle</div>
+        <div class="quote-attr">Syndee Consult founding principle</div>
       </div>
     </section>
 
@@ -224,16 +224,14 @@
             </div>
             <div class="tb-cell">
               <div class="tb-label">REV.</div>
-              <div class="tb-value">A — {{ year }}</div>
+              <div class="tb-value">A - {{ year }}</div>
             </div>
           </div>
           <div class="tb-row">
             <div class="tb-cell">
               <div class="tb-label">CONTACT</div>
               <div class="tb-value">
-                <a href="mailto:cynthia@trysyndee.com"
-                  >cynthia@trysyndee.com</a
-                >
+                <a href="mailto:cynthia@trysyndee.com">cynthia@trysyndee.com</a>
               </div>
             </div>
             <div class="tb-cell">
@@ -242,7 +240,7 @@
             </div>
             <div class="tb-cell">
               <div class="tb-label">FOUNDED</div>
-              <div class="tb-value">2016</div>
+              <div class="tb-value">2025</div>
             </div>
             <div class="tb-cell">
               <div class="tb-label">DWG NO.</div>
@@ -343,7 +341,7 @@ const process = [
 
 const plates = [
   {
-    tag: "PLATE 01 — LOGISTICS",
+    tag: "PLATE 01 - LOGISTICS",
     title: "Routing engine rebuild, Northwind",
     client: "Northwind Logistics · 6-month engagement",
     desc: "Replaced a brittle batch system with a real-time routing engine, cutting dispatch decisions from hours to seconds.",
@@ -353,7 +351,7 @@ const plates = [
     ],
   },
   {
-    tag: "PLATE 02 — HEALTHCARE",
+    tag: "PLATE 02 - HEALTHCARE",
     title: "Patient intake platform, Halcyon",
     client: "Halcyon Health · 9-month engagement",
     desc: "Designed and built a HIPAA-compliant intake system replacing paper forms across 40 clinics.",
@@ -365,7 +363,7 @@ const plates = [
 ];
 
 useHead({
-  title: "Syndee Consult — Software, built true.",
+  title: "Syndee Consult - Software, built true.",
   meta: [
     {
       name: "description",

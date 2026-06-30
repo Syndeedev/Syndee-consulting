@@ -316,7 +316,7 @@ h2.section-title {
   letter-spacing: 0.03em;
 }
 
-/* CAPABILITIES — spec sheet cards */
+/* CAPABILITIES - spec sheet cards */
 .spec-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -372,7 +372,7 @@ h2.section-title {
   font-size: 12px;
 }
 
-/* PROCESS — circuit trace */
+/* PROCESS - circuit trace */
 .process-line {
   position: relative;
   margin-top: 20px;
@@ -431,7 +431,7 @@ h2.section-title {
   color: var(--paper-dim);
 }
 
-/* WORK — blueprint plates */
+/* WORK - blueprint plates */
 .plates {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -520,7 +520,7 @@ blockquote {
   flex-wrap: wrap;
 }
 
-/* FOOTER — title block */
+/* FOOTER - title block */
 footer {
   border-top: 1px solid var(--line);
   padding: 0;
