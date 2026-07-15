@@ -6,7 +6,6 @@
         <h1>Terms of Service</h1>
         <div class="legal-meta">
           <span><strong>EFFECTIVE</strong> {{ effective }}</span>
-          <span><strong>DWG NO.</strong> PL-002-TOS</span>
         </div>
       </div>
 
@@ -34,18 +33,34 @@
         <p>
           Each consulting engagement is defined by a separate written agreement,
           such as a statement of work or master services agreement, signed by
-          both parties. That agreement sets out the specific scope, deliverables,
-          timelines, fees, and responsibilities for the engagement. Where these
-          Terms conflict with a signed engagement agreement, the signed agreement
-          controls for that engagement.
+          both parties. That agreement sets out the specific scope,
+          deliverables, timelines, fees, and responsibilities for the
+          engagement. Where these Terms conflict with a signed engagement
+          agreement, the signed agreement controls for that engagement.
         </p>
         <p>When using the Services, you agree that you will:</p>
         <ul>
-          <li>Provide accurate and complete information when you contact us or engage us.</li>
-          <li>Use the Services only for lawful purposes and in compliance with applicable laws and regulations.</li>
-          <li>Not attempt to gain unauthorized access to our website, systems, or networks.</li>
-          <li>Not interfere with or disrupt the integrity or performance of the website, including through malware, scraping, or excessive automated requests.</li>
-          <li>Not copy, reproduce, or resell any part of the Services without our prior written consent.</li>
+          <li>
+            Provide accurate and complete information when you contact us or
+            engage us.
+          </li>
+          <li>
+            Use the Services only for lawful purposes and in compliance with
+            applicable laws and regulations.
+          </li>
+          <li>
+            Not attempt to gain unauthorized access to our website, systems, or
+            networks.
+          </li>
+          <li>
+            Not interfere with or disrupt the integrity or performance of the
+            website, including through malware, scraping, or excessive automated
+            requests.
+          </li>
+          <li>
+            Not copy, reproduce, or resell any part of the Services without our
+            prior written consent.
+          </li>
         </ul>
 
         <h2><span class="sec-no">§2.0</span> Eligibility</h2>
@@ -55,37 +70,37 @@
           businesses and professionals, not for personal or consumer use.
         </p>
         <p>
-          If you access the Services or engage us on behalf of a company or other
-          organization, you represent that you have the authority to bind that
-          organization to these Terms and to any engagement agreement you enter
-          into with us. You are responsible for ensuring that anyone acting on
-          your behalf complies with these Terms.
+          If you access the Services or engage us on behalf of a company or
+          other organization, you represent that you have the authority to bind
+          that organization to these Terms and to any engagement agreement you
+          enter into with us. You are responsible for ensuring that anyone
+          acting on your behalf complies with these Terms.
         </p>
 
         <h2><span class="sec-no">§3.0</span> Intellectual Property</h2>
         <p>
           All content on this website, including text, design, graphics, layout,
-          logos, and the Syndee name and marks, is owned by or licensed to us and
-          is protected by intellectual property laws. Except as expressly stated,
-          nothing in these Terms grants you any right or license to use our
-          intellectual property. Client names, case studies, and metrics shown on
-          the website are presented for illustrative purposes.
+          logos, and the Syndee name and marks, is owned by or licensed to us
+          and is protected by intellectual property laws. Except as expressly
+          stated, nothing in these Terms grants you any right or license to use
+          our intellectual property. Client names, case studies, and metrics
+          shown on the website are presented for illustrative purposes.
         </p>
         <p>
           Ownership of work produced during a consulting engagement is governed
           by the signed engagement agreement for that engagement. Unless that
-          agreement states otherwise, deliverables we create specifically for you
-          become your property upon full payment of the fees due for them, and we
-          assign to you the intellectual property rights in those deliverables at
-          that point.
+          agreement states otherwise, deliverables we create specifically for
+          you become your property upon full payment of the fees due for them,
+          and we assign to you the intellectual property rights in those
+          deliverables at that point.
         </p>
         <p>
           We retain ownership of any tools, libraries, frameworks, methods, and
           know-how that we developed before or independently of your engagement,
           as well as general skills and experience we gain. Where such
-          pre-existing materials are incorporated into your deliverables, we grant
-          you a non-exclusive, perpetual license to use them as part of those
-          deliverables.
+          pre-existing materials are incorporated into your deliverables, we
+          grant you a non-exclusive, perpetual license to use them as part of
+          those deliverables.
         </p>
 
         <h2><span class="sec-no">§4.0</span> Data Security</h2>
@@ -115,8 +130,8 @@
         <h2><span class="sec-no">§5.0</span> Termination</h2>
         <p>
           We may suspend or terminate your access to the website at any time if
-          you breach these Terms or use the Services in a way that may cause harm
-          to us, other users, or third parties.
+          you breach these Terms or use the Services in a way that may cause
+          harm to us, other users, or third parties.
         </p>
         <p>
           Termination of a consulting engagement is governed by the signed
@@ -161,7 +176,7 @@
 </template>
 
 <script setup>
-const effective = "July 15, 2026";
+const effective = "July 14, 2026";
 
 useHead({
   title: "Terms of Service - Syndee Software Services",

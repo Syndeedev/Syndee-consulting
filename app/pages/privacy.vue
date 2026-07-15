@@ -6,7 +6,6 @@
         <h1>Privacy Policy</h1>
         <div class="legal-meta">
           <span><strong>EFFECTIVE</strong> {{ effective }}</span>
-          <span><strong>DWG NO.</strong> PL-003-PRV</span>
         </div>
       </div>
 

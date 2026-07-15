@@ -35,10 +35,10 @@
             <div class="tb-label">FOUNDED</div>
             <div class="tb-value">2025</div>
           </div>
-          <div class="tb-cell">
+          <!-- <div class="tb-cell">
             <div class="tb-label">DWG NO.</div>
             <div class="tb-value">PL-001-IDX</div>
-          </div>
+          </div> -->
         </div>
       </div>
       <div class="footer-bottom">
