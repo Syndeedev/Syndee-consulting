@@ -2,7 +2,7 @@
   <section class="legal" style="border-top: none">
     <div class="wrap">
       <div class="legal-head">
-        <div class="tag">§ LEGAL — PRIVACY POLICY</div>
+        <div class="tag">§ LEGAL - PRIVACY POLICY</div>
         <h1>Privacy Policy</h1>
         <div class="legal-meta">
           <span><strong>EFFECTIVE</strong> {{ effective }}</span>
@@ -12,8 +12,8 @@
 
       <div class="legal-body">
         <p>
-          This Privacy Policy explains how Syndee Consult ("we", "us", or "our")
-          handles information when you visit our website or contact us
+          This Privacy Policy explains how Syndee Software Services ("we", "us",
+          or "our") handles information when you visit our website or contact us
           (collectively, the "Site"). We keep data collection to the minimum
           needed to run our business and respond to you.
         </p>
@@ -22,13 +22,14 @@
         <ul>
           <li>
             <strong>Information you give us.</strong> When you email us or start
-            a brief, we receive your name, email address, and anything you choose
-            to include about your project.
+            a brief, we receive your name, email address, and anything you
+            choose to include about your project.
           </li>
           <li>
-            <strong>Usage data.</strong> Like most websites, our hosting provider
-            may automatically log technical data such as IP address, browser
-            type, and pages visited, for security and performance purposes.
+            <strong>Usage data.</strong> Like most websites, our hosting
+            provider may automatically log technical data such as IP address,
+            browser type, and pages visited, for security and performance
+            purposes.
           </li>
           <li>
             <strong>Cookies.</strong> The Site uses only the cookies strictly
@@ -60,10 +61,10 @@
         <h2><span class="sec-no">§4.0</span> Sharing and disclosure</h2>
         <p>
           We share information only with service providers who help us operate
-          the Site (for example, hosting and email providers), and only as needed
-          for them to perform their services. We may also disclose information
-          when required by law or to protect our rights. We do not share your
-          information with advertisers.
+          the Site (for example, hosting and email providers), and only as
+          needed for them to perform their services. We may also disclose
+          information when required by law or to protect our rights. We do not
+          share your information with advertisers.
         </p>
 
         <h2><span class="sec-no">§5.0</span> Data retention</h2>
@@ -76,11 +77,11 @@
 
         <h2><span class="sec-no">§6.0</span> Your rights</h2>
         <p>
-          Depending on where you live, you may have the right to access, correct,
-          delete, or restrict the processing of your personal data, and to object
-          to certain processing or request portability. To exercise any of these
-          rights, contact us at the address below and we will respond within the
-          time required by applicable law.
+          Depending on where you live, you may have the right to access,
+          correct, delete, or restrict the processing of your personal data, and
+          to object to certain processing or request portability. To exercise
+          any of these rights, contact us at the address below and we will
+          respond within the time required by applicable law.
         </p>
 
         <h2><span class="sec-no">§7.0</span> Security</h2>
@@ -109,12 +110,6 @@
           For any privacy question or request, contact us at
           <a href="mailto:cynthia@trysyndee.com">cynthia@trysyndee.com</a>.
         </p>
-
-        <div class="legal-note">
-          This document is a general template and does not constitute legal
-          advice. Please have it reviewed by qualified counsel before relying on
-          it in production.
-        </div>
       </div>
     </div>
   </section>
@@ -124,11 +119,12 @@
 const effective = "July 14, 2026";
 
 useHead({
-  title: "Privacy Policy — Syndee Consult",
+  title: "Privacy Policy - Syndee Software Services",
   meta: [
     {
       name: "description",
-      content: "How Syndee Consult handles information collected through its website.",
+      content:
+        "How Syndee Software Services handles information collected through its website.",
     },
   ],
 });

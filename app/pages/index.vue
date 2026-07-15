@@ -8,7 +8,7 @@
             We build the software your business <em>stands on.</em>
           </h1>
           <p class="sub">
-            Syndee Consult is a small team of engineers who design and ship
+            Syndee Software Services is a small team of engineers who design and ship
             production software for companies that can't afford to get the
             foundation wrong.
           </p>
@@ -163,7 +163,7 @@
           "A plumb line doesn't care what's fashionable. It just tells you
           what's true."
         </blockquote>
-        <div class="quote-attr">Syndee Consult founding principle</div>
+        <div class="quote-attr">Syndee Software Services founding principle</div>
       </div>
     </section>
 
@@ -294,12 +294,12 @@ const plates = [
 ];
 
 useHead({
-  title: "Syndee Consult - Software, built true.",
+  title: "Syndee Software Services - Software, built true.",
   meta: [
     {
       name: "description",
       content:
-        "Syndee Consult is a software consultancy that builds production software for companies that can't afford to get the foundation wrong.",
+        "Syndee Software Services is a software consultancy that builds production software for companies that can't afford to get the foundation wrong.",
     },
   ],
 });

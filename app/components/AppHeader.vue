@@ -4,7 +4,7 @@
       <nav>
         <NuxtLink class="logo" to="/">
           <div class="mark"><span>S</span></div>
-          SYNDEE CONSULT
+          SYNDEE SOFTWARE SERVICES
         </NuxtLink>
         <div class="navlinks">
           <NuxtLink to="/#capabilities">Capabilities</NuxtLink>

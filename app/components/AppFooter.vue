@@ -5,11 +5,11 @@
         <div class="tb-row">
           <div class="tb-cell">
             <div class="tb-label">FIRM</div>
-            <div class="tb-value">Syndee Consult Software Consultancy</div>
+            <div class="tb-value">Syndee Software Services</div>
           </div>
           <div class="tb-cell">
             <div class="tb-label">DRAWN BY</div>
-            <div class="tb-value">Engineering, Syndee Consult</div>
+            <div class="tb-value">Engineering, Syndee Software Services</div>
           </div>
           <div class="tb-cell">
             <div class="tb-label">SCALE</div>
@@ -42,7 +42,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© {{ year }} SYNDEE CONSULT</span>
+        <span>© {{ year }} SYNDEE SOFTWARE SERVICES</span>
         <div class="footer-legal">
           <NuxtLink to="/terms">Terms of Service</NuxtLink>
           <NuxtLink to="/privacy">Privacy Policy</NuxtLink>
